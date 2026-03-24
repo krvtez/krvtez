@@ -1,11 +1,8 @@
 <h1 align="center">Hello, I'm krateZ aka. Nevio</h1>
 <h3 align="center">A passionate frontend developer from Germany</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=krvtez&label=Profile%20views&color=0e75b6&style=flat" alt="krvtez" /> </p>
-
-- 👨‍💻 All of my projects are available on my [Website](https://kratez.eu/portfolio)
-
-- 📫 How to reach me **kt@kratez.eu**
+- 👨‍💻 [Portfolio](https://kratez.eu/portfolio)
+- 📫 Contact - **kt@kratez.eu**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
