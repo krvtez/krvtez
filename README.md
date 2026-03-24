@@ -3,13 +3,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=krvtez&label=Profile%20views&color=0e75b6&style=flat" alt="krvtez" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=krvtez" alt="krvtez" /></a> </p>
-
-- 👨‍💻 All of my projects are available at [https://kratez.eu/portfolio](https://kratez.eu/portfolio)
+- 👨‍💻 All of my projects are available on my [Website](https://kratez.eu/portfolio)
 
 - 📫 How to reach me **kt@kratez.eu**
-
-- 📄 Know about my experiences [https://kratez.eu/portfolio](https://kratez.eu/portfolio)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
