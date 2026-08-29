@@ -1,8 +1,7 @@
-<h1 align="center">Hello, I'm krateZ aka. Nevio</h1>
-<h3 align="center">A passionate frontend developer from Germany</h3>
+<h1 align="center">Hello, I'm krateZ</h1>
+<h3 align="center">A passionate frontend developer based in Europe</h3>
 
-- 👨‍💻 [Portfolio](https://kratez.eu/portfolio)
-- 📫 Contact - **kt@kratez.eu**
+- 📫 Contact - **kt@ventic.studio**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
